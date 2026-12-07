@@ -183,5 +183,6 @@
     "chat.viewSessions.orientation": "stacked",
     "githubPullRequests.pushBranch": "always",
     "git.pruneOnFetch": true,
-    "git.autofetch": true
+    "git.autofetch": true,
+    "workbench.editor.useModal": "off"
 }
