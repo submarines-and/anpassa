@@ -1,76 +1,64 @@
 {
-    "workbench.startupEditor": "none",
-    "editor.fontFamily": "Menlo",
-    "editor.minimap.enabled": false,
-    "explorer.confirmDelete": false,
-    "explorer.confirmDragAndDrop": false,
-    "explorer.autoReveal": false,
-    "explorer.excludeGitIgnore": false,
-    "editor.codeActionsOnSave": {
-        "source.fixAll": "explicit",
-        "source.organizeImports": "explicit"
-    },
-    "editor.formatOnSave": true,
-    "typescript.updateImportsOnFileMove.enabled": "always",
-    "editor.wordSeparators": "`~!@%^&*()=+[{]}\\|;:'\",.<>/?-",
-    "breadcrumbs.enabled": true,
-    "javascript.preferences.quoteStyle": "single",
-    "files.exclude": {
-        "**/.git": true,
-        "**/node_modules": true,
-        "**/dist": true,
-        "**/buildcache": true
-    },
-    "scssFormatter.printWidth": 500,
-    "editor.wordWrapColumn": 500,
-    "html.format.wrapLineLength": 0,
-    "xml.format.maxLineWidth": 0,
-    "editor.wordWrap": "on",
-    "extensions.ignoreRecommendations": true,
-    "workbench.tree.expandMode": "singleClick",
-    "git.allowForcePush": true,
-    "git.mergeEditor": false,
-    "git.defaultCloneDirectory": "/Users/submarines/dev",
-    "redhat.telemetry.enabled": false,
-    "javascript.updateImportsOnFileMove.enabled": "always",
-    "security.workspace.trust.untrustedFiles": "open",
-    "[scss]": {
-        "editor.defaultFormatter": "sibiraj-s.vscode-scss-formatter"
-    },
-    "window.autoDetectColorScheme": true,
-    "[dart]": {
-        "editor.formatOnSave": true,
-        "editor.formatOnType": true,
-        "editor.selectionHighlight": false,
-        "editor.suggest.snippetsPreventQuickSuggestions": false,
-        "editor.suggestSelection": "first",
-        "editor.tabCompletion": "onlySnippets",
-        "editor.wordBasedSuggestions": "off"
-    },
-    "[proto3]": {
-        "editor.defaultFormatter": "zxh404.vscode-proto3"
-    },
-    "[typescript]": {
-        "editor.defaultFormatter": "vscode.typescript-language-features"
-    },
-    "workbench.editor.openSideBySideDirection": "down",
-    "[javascript]": {
-        "editor.defaultFormatter": "vscode.typescript-language-features"
+    "[cpp]": {
+        "editor.defaultFormatter": "ms-vscode.cpptools"
     },
     "[css]": {
         "editor.defaultFormatter": "sibiraj-s.vscode-scss-formatter"
     },
-    "[cpp]": {
-        "editor.defaultFormatter": "ms-vscode.cpptools"
+    "[dockercompose]": {
+        "editor.autoIndent": "advanced",
+        "editor.defaultFormatter": "redhat.vscode-yaml",
+        "editor.insertSpaces": true,
+        "editor.tabSize": 2
     },
+    "[github-actions-workflow]": {
+        "editor.defaultFormatter": "redhat.vscode-yaml"
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "[scss]": {
+        "editor.defaultFormatter": "sibiraj-s.vscode-scss-formatter"
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "breadcrumbs.enabled": true,
     "C_Cpp.clang_format_fallbackStyle": "{  BasedOnStyle: LLVM, PointerAlignment: Left, ColumnLimit: 0, IndentWidth: 4, AccessModifierOffset: -4, BreakBeforeBraces: Stroustrup }",
+    "C_Cpp.debugShortcut": false,
     "C_Cpp.files.exclude": {
         "**.o": true,
         "**.tmp": true
     },
     "C_Cpp.intelliSenseEngine": "Tag Parser",
+    "chat.titleBar.openInAgentsWindow.enabled": false,
+    "chat.tools.terminal.autoApprove": {
+        "dotnet build": true,
+        "dotnet run": true,
+        "yarn workspace": true
+    },
+    "chat.tools.urls.autoApprove": {
+        "http://127.0.0.1*": true,
+        "http://localhost*": true,
+        "https://127.0.0.1*": true,
+        "https://localhost*": true
+    },
+    "chat.viewSessions.orientation": "stacked",
+    "debug.onTaskErrors": "abort",
+    "editor.codeActionsOnSave": {
+        "source.fixAll": "explicit",
+        "source.organizeImports": "explicit",
+        "source.sort.json": "always"
+    },
+    "editor.folding": false,
+    "editor.formatOnSave": true,
+    "editor.minimap.enabled": false,
+    "editor.wordSeparators": "`~!@%^&*()=+[{]}\\|;:'\",.<>/?-",
+    "editor.wordWrap": "on",
+    "editor.wordWrapColumn": 500,
+    "extensions.ignoreRecommendations": true,
     "files.associations": {
-        "complex": "cpp",
+        "__availability": "cpp",
         "__bit_reference": "cpp",
         "__bits": "cpp",
         "__config": "cpp",
@@ -86,6 +74,7 @@
         "__threading_support": "cpp",
         "__tree": "cpp",
         "__tuple": "cpp",
+        "algorithm": "cpp",
         "array": "cpp",
         "atomic": "cpp",
         "bitset": "cpp",
@@ -94,6 +83,7 @@
         "clocale": "cpp",
         "cmath": "cpp",
         "compare": "cpp",
+        "complex": "cpp",
         "concepts": "cpp",
         "cstdarg": "cpp",
         "cstddef": "cpp",
@@ -122,6 +112,7 @@
         "optional": "cpp",
         "ostream": "cpp",
         "ratio": "cpp",
+        "set": "cpp",
         "sstream": "cpp",
         "stack": "cpp",
         "stdexcept": "cpp",
@@ -133,56 +124,50 @@
         "type_traits": "cpp",
         "typeinfo": "cpp",
         "unordered_map": "cpp",
-        "variant": "cpp",
-        "vector": "cpp",
-        "algorithm": "cpp",
-        "set": "cpp",
         "unordered_set": "cpp",
-        "__availability": "cpp"
+        "variant": "cpp",
+        "vector": "cpp"
     },
-    "git.openRepositoryInParentFolders": "never",
-    "debug.onTaskErrors": "abort",
-    "workbench.tree.enableStickyScroll": false,
-    "git.path": "/usr/bin/git",
-    "workbench.colorTheme": "Light Modern",
-    "[dockercompose]": {
-        "editor.insertSpaces": true,
-        "editor.tabSize": 2,
-        "editor.autoIndent": "advanced",
-        "editor.defaultFormatter": "redhat.vscode-yaml"
+    "files.exclude": {
+        "**/.git": true,
+        "**/bin": true,
+        "**/buildcache": true,
+        "**/dist": true,
+        "**/node_modules": true,
+        "**/obj": true
     },
-    "[github-actions-workflow]": {
-        "editor.defaultFormatter": "redhat.vscode-yaml"
-    },
-    "platformio-ide.disablePIOHomeStartup": true,
-    "window.confirmSaveUntitledWorkspace": false,
-    "platformio-ide.autoOpenPlatformIOIniFile": false,
-    "platformio-ide.activateProjectOnTextEditorChange": true,
-    "rest-client.enableTelemetry": false,
-    "platformio-ide.showEditorTitleShortcuts": false,
-    "C_Cpp.debugShortcut": false,
-    "workbench.preferredLightColorTheme": "Light Modern",
-    "workbench.preferredDarkColorTheme": "Dark Modern",
-    "yaml.format.printWidth": 5000,
-    "update.showReleaseNotes": false,
-    "editor.folding": false,
-    "network.meteredConnection": "off",
-    "chat.tools.terminal.autoApprove": {
-        "yarn workspace": true,
-        "dotnet build": true,
-        "dotnet run": true
-    },
-    "chat.tools.urls.autoApprove": {
-        "http://localhost*": true,
-        "https://localhost*": true,
-        "http://127.0.0.1*": true,
-        "https://127.0.0.1*": true
-    },
-    "chat.titleBar.openInAgentsWindow.enabled": false,
-    "workbench.editor.empty.hint": "hidden",
-    "chat.viewSessions.orientation": "stacked",
-    "githubPullRequests.pushBranch": "always",
-    "git.pruneOnFetch": true,
+    "git.allowForcePush": true,
     "git.autofetch": true,
-    "workbench.editor.useModal": "off"
+    "git.defaultCloneDirectory": "/Users/submarines/Developer",
+    "git.mergeEditor": true,
+    "git.openRepositoryInParentFolders": "never",
+    "git.path": "/usr/bin/git",
+    "git.pruneOnFetch": true,
+    "githubPullRequests.pushBranch": "always",
+    "html.format.wrapLineLength": 0,
+    "js/ts.preferences.quoteStyle": "single",
+    "js/ts.updateImportsOnFileMove.enabled": "always",
+    "network.meteredConnection": "off",
+    "platformio-ide.activateProjectOnTextEditorChange": true,
+    "platformio-ide.autoOpenPlatformIOIniFile": false,
+    "platformio-ide.disablePIOHomeStartup": true,
+    "platformio-ide.showEditorTitleShortcuts": false,
+    "redhat.telemetry.enabled": false,
+    "rest-client.enableTelemetry": false,
+    "scssFormatter.printWidth": 500,
+    "security.workspace.trust.untrustedFiles": "open",
+    "update.showReleaseNotes": false,
+    "window.autoDetectColorScheme": true,
+    "window.confirmSaveUntitledWorkspace": false,
+    "workbench.colorTheme": "Light Modern",
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.editor.openSideBySideDirection": "down",
+    "workbench.editor.useModal": "off",
+    "workbench.preferredDarkColorTheme": "Dark Modern",
+    "workbench.preferredLightColorTheme": "Light Modern",
+    "workbench.startupEditor": "none",
+    "workbench.tree.enableStickyScroll": false,
+    "workbench.tree.expandMode": "singleClick",
+    "xml.format.maxLineWidth": 0,
+    "yaml.format.printWidth": 500
 }
