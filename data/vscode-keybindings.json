@@ -790,5 +790,15 @@
     {
         "key": "cmd+b",
         "command": "workbench.action.debug.run"
+    },
+    {
+        "key": "backspace",
+        "command": "git.deleteBranch",
+        "when": "focusedView == 'workbench.scm.history'"
+    },
+    {
+        "key": "cmd+b",
+        "command": "git.branchFrom",
+        "when": "focusedView == 'workbench.scm.history'"
     }
 ]
