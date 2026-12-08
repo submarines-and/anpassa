@@ -139,6 +139,7 @@
     "git.allowForcePush": true,
     "git.autofetch": true,
     "git.defaultCloneDirectory": "/Users/submarines/Developer",
+    "git.enableSmartCommit": true,
     "git.mergeEditor": true,
     "git.openRepositoryInParentFolders": "never",
     "git.path": "/usr/bin/git",
