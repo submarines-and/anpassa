@@ -880,5 +880,43 @@
         "key": "ctrl+b",
         "command": "-cursorLeft",
         "when": "textInputFocus"
+    },
+    {
+        "key": "ctrl+e",
+        "command": "workbench.view.explorer",
+        "when": "viewContainer.workbench.view.explorer.enabled && !layoutMode"
+    },
+    {
+        "key": "shift+cmd+e",
+        "command": "-workbench.view.explorer",
+        "when": "viewContainer.workbench.view.explorer.enabled && !layoutMode"
+    },
+    {
+        "key": "ctrl+x",
+        "command": "workbench.view.extensions",
+        "when": "viewContainer.workbench.view.extensions.enabled && !layoutMode"
+    },
+    {
+        "key": "shift+cmd+x",
+        "command": "-workbench.view.extensions",
+        "when": "viewContainer.workbench.view.extensions.enabled && !layoutMode"
+    },
+    {
+        "key": "ctrl+f",
+        "command": "workbench.view.search"
+    },
+    {
+        "key": "ctrl+r",
+        "command": "workbench.view.scm",
+        "when": "workbench.scm.active"
+    },
+    {
+        "key": "ctrl+shift+g",
+        "command": "-workbench.view.scm",
+        "when": "workbench.scm.active"
+    },
+    {
+        "key": "ctrl+d",
+        "command": "workbench.view.extension.github-pull-requests"
     }
 ]
