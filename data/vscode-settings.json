@@ -48,7 +48,7 @@
     "editor.codeActionsOnSave": {
         "source.fixAll": "explicit",
         "source.organizeImports": "explicit",
-        "source.sort.json": "always"
+        "source.sort.json": "never"
     },
     "editor.folding": false,
     "editor.formatOnSave": true,
@@ -56,6 +56,7 @@
     "editor.wordSeparators": "`~!@%^&*()=+[{]}\\|;:'\",.<>/?-",
     "editor.wordWrap": "on",
     "editor.wordWrapColumn": 500,
+    "explorer.confirmDelete": false,
     "extensions.ignoreRecommendations": true,
     "files.associations": {
         "__availability": "cpp",
