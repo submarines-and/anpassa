@@ -31,11 +31,15 @@
         "**.tmp": true
     },
     "C_Cpp.intelliSenseEngine": "Tag Parser",
+    "chat.defaultConfiguration": {
+        "approvals": "allowAll",
+        "mode": "autopilot"
+    },
     "chat.titleBar.openInAgentsWindow.enabled": false,
+    "chat.tools.global.autoApprove": true,
+    "chat.tools.terminal.enableAutoApprove": true,
     "chat.tools.terminal.autoApprove": {
-        "dotnet build": true,
-        "dotnet run": true,
-        "yarn workspace": true
+        "/.*/": true
     },
     "chat.tools.urls.autoApprove": {
         "http://127.0.0.1*": true,
