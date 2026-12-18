@@ -60,6 +60,7 @@
     "editor.wordSeparators": "`~!@%^&*()=+[{]}\\|;:'\",.<>/?-",
     "editor.wordWrap": "on",
     "editor.wordWrapColumn": 500,
+    "explorer.autoReveal": false,
     "explorer.confirmDelete": false,
     "extensions.ignoreRecommendations": true,
     "files.associations": {
